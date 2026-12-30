@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "676083152489",
+    "firebase_url": "https://vendapay-33987-default-rtdb.firebaseio.com",
+    "project_id": "vendapay-33987",
+    "storage_bucket": "vendapay-33987.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676083152489:android:c5672f87c0722e6f2994f8",
+        "android_client_info": {
+          "package_name": "com.gos.vendapay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbN6WzoMcTPbH5E4oZyYgIM4kQNcFfrUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676083152489:android:a8ba3c7ea329a0442994f8",
+        "android_client_info": {
+          "package_name": "com.gos.vendapay.manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbN6WzoMcTPbH5E4oZyYgIM4kQNcFfrUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676083152489:android:227f554f2d2a95022994f8",
+        "android_client_info": {
+          "package_name": "com.gos.vendapay.seller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbN6WzoMcTPbH5E4oZyYgIM4kQNcFfrUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
